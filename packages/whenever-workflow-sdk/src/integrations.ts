@@ -17,6 +17,7 @@ export const AI_TEXT_MODELS = [
   "openai/gpt-6-luna",
   "openai/gpt-6-sol",
   "openai/gpt-6.1-sol",
+  "openai/gpt-6.2-sol",
 ] as const;
 
 export type AiTextModel = (typeof AI_TEXT_MODELS)[number];
